@@ -1,8 +1,10 @@
-# My 14 Year-Old (Neo)Vim Configuration
+# dot_vim is dead. It was 15.
+
+I make [Instrument](https://instrument.work/?utm_source=github-readme&utm_content=dot-vim), an AI workspace for your computer. It stores every chat and memory as plain text files.
 
 ## About
 
-I've been iterating on this configuration for more than 14 years and 1,000
+I iterated on this configuration for 15 years and more than 1,000
 commits. **It's very unlikely you'd want to use it directly.** Instead, feel
 free to learn and take snippets from it.
 
