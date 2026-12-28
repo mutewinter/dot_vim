@@ -35,3 +35,7 @@
 <p align="center">
   Came for the Vim configuration? Every file is still here, and the <a href="README.old.md">old README</a> has the plugin list and install steps.
 </p>
+
+<p align="center">
+  <a href="https://instrument.work/?utm_source=github-readme&utm_content=dot-vim-screenshot"><img src=".github/assets/instrument-windows.webp" width="838" alt="Two Instrument windows: a chat beside the Downloads folder, and a chat beside a website with a side panel of apps, chats, files and bookmarks"></a>
+</p>
